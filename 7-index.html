@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA6FLIXX | Merch + Music</title>
+<meta name="description" content="GTA6FLIXX. Wild GTA-style merch and music. Tees, hoodies, hats, mugs, stickers, posters and more.">
+<meta name="theme-color" content="#07000d"><meta property="og:title" content="GTA6FLIXX | Merch + Music"><meta property="og:image" content="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff2fb3;--hot:#ff5cc8;--cyan:#27e8ff;--lime:#b6ff2a;--sun:#ffb02e;--bg:#07000d;--card:#150a22;--ink:#fff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:radial-gradient(circle at 20% 0,#3a0a63 0,transparent 40%),radial-gradient(circle at 90% 20%,#0a3a5e 0,transparent 35%),var(--bg);color:var(--ink);font-family:'Archivo',system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+nav{position:sticky;top:0;z-index:20;background:rgba(7,0,13,.9);backdrop-filter:blur(8px);border-bottom:1px solid #ff2fb355}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+nav b{font-family:'Archivo Black';font-size:18px;background:linear-gradient(90deg,var(--pink),var(--sun));-webkit-background-clip:text;color:transparent}
+nav a.l{color:#ddd;text-decoration:none;font-weight:700;font-size:14px;margin-left:14px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.buy{background:linear-gradient(135deg,var(--pink),var(--sun));color:#000;box-shadow:0 0 22px #ff2fb388}
+.ghost{border:2px solid var(--cyan);color:var(--cyan);background:transparent}
+.hero{text-align:center;padding:26px 0 8px}.hero img.logo{width:100%;max-width:760px;mix-blend-mode:screen}
+.hero h1{font-family:'Archivo Black';font-size:clamp(28px,7vw,54px);text-transform:uppercase;line-height:1;margin:6px 0 10px;text-shadow:0 0 30px #ff2fb3}
+.hero p{color:#e8d9ff;font-weight:700;margin-bottom:16px}
+.hero .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero img.car{width:100%;max-width:760px;margin-top:6px;mix-blend-mode:screen}
+.marq{background:linear-gradient(90deg,var(--pink),var(--sun),var(--lime),var(--cyan));color:#000;font-family:'Archivo Black';text-transform:uppercase;text-align:center;padding:10px;font-size:14px;letter-spacing:.08em}
+h2.t{font-family:'Archivo Black';font-size:clamp(28px,6vw,44px);text-transform:uppercase;margin:44px 0 6px}
+.sub{color:#cdb8e8;font-weight:700;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:2px solid #ff2fb344;border-radius:20px;padding:10px 10px 14px;display:flex;flex-direction:column}
+.stage{position:relative;aspect-ratio:1;border-radius:14px;background:#0c0416;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.item{position:relative;overflow:hidden}
+.item .art{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6%}
+.art img.lg{width:88%;display:block;mix-blend-mode:screen}.art img.cr{width:96%;display:block;mix-blend-mode:screen;margin-top:-4%}
+.art .gag{font:900 11px/1.1 'Archivo Black';text-align:center;background:#fff;color:#000;border-radius:8px;padding:4px 7px;margin-bottom:2px;border:2px solid #000;max-width:90%}
+.tee,.hoodie{width:86%;height:86%;clip-path:polygon(33% 0,40% 5%,60% 5%,67% 0,100% 20%,90% 38%,82% 32%,82% 100%,18% 100%,18% 32%,10% 38%,0 20%)}
+.hoodie{clip-path:polygon(30% 0,42% 8%,58% 8%,70% 0,100% 22%,92% 55%,82% 50%,82% 100%,18% 100%,18% 50%,8% 55%,0 22%)}
+.tee .art,.hoodie .art{padding:26% 20% 10%}
+.hat{width:78%;height:46%;border-radius:50% 50% 14% 14%/70% 70% 14% 14%;margin-bottom:6%}
+.hat .art{padding:8%}.hat .art img.lg{width:70%}.hat .art img.cr{display:none}.hat .art .gag{display:none}
+.brim{position:absolute;width:66%;height:11%;bottom:22%;border-radius:0 0 60% 60%;transform:translateX(18%);filter:brightness(.8)}
+.mug{width:60%;height:64%;border-radius:8% 8% 16% 16%}.mug .art{padding:6%}.mug .art .gag{display:none}
+.handle{position:absolute;width:20%;height:34%;border:9px solid;border-left:0;border-radius:0 40px 40px 0;right:12%}
+.sticker{width:74%;height:74%;border-radius:22%;border:6px solid #fff;box-shadow:0 0 0 2px #000}
+.poster{width:62%;height:84%;border:6px solid #fff;box-shadow:0 8px 20px #000}.poster .art{padding:8% 6%}
+.case{width:48%;height:84%;border-radius:18%;border:5px solid #111}.case .art{padding:10% 5%}.case .art .gag{display:none}
+.cam{position:absolute;top:5%;left:8%;width:30%;height:16%;border-radius:30%;background:#111;z-index:2}
+.tote{width:70%;height:62%;margin-top:18%}.tote .art{padding:12% 6% 6%}.tote .art{padding:6%}
+.strap{position:absolute;width:30%;height:18%;top:12%;border:7px solid;border-bottom:0;border-radius:60px 60px 0 0}
+.name{font-family:'Archivo Black';font-size:15px;margin-top:10px}.price{font-weight:800;color:var(--lime);margin:2px 0 8px}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.sw button{width:22px;height:22px;border-radius:50%;border:2px solid #fff;cursor:pointer;padding:0}.sw button.on{outline:3px solid var(--cyan)}
+.card .btn{margin-top:auto;text-align:center;padding:11px 10px;font-size:14px}
+.note{background:#1d0b33;border:2px dashed var(--cyan);border-radius:16px;padding:14px 16px;margin:18px 0;font-weight:700;color:#dff}
+.albums{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:700px){.albums{grid-template-columns:repeat(3,1fr)}}
+.alb{background:var(--card);border:2px solid #27e8ff44;border-radius:20px;overflow:hidden}.alb img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+.alb div{padding:14px}.alb h3{font-family:'Archivo Black';font-size:17px;text-transform:uppercase}.alb .r{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.alb .btn{padding:9px 14px;font-size:13px}
+footer{text-align:center;color:#a893c4;padding:44px 16px 90px;font-size:13px}
+.sticky{position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px;background:linear-gradient(0deg,#07000d 60%,transparent)}.sticky a{display:block;text-align:center;font-size:17px}
+@media(min-width:760px){.sticky{display:none}}
+</style></head><body>
+<nav><div class="wrap"><b>GTA6FLIXX</b><div><a class="l" href="#music">Music</a><a class="btn buy" style="margin-left:12px;padding:9px 16px;font-size:14px" href="#merch">Merch Soon</a></div></div></nav>
+<header class="hero wrap">
+<img class="logo" src="logo.png" alt="GTA6FLIXX">
+<h1>Merch dropping soon</h1><p>Wild GTA6FLIXX gear is on the way. Music is streaming now.</p>
+<div class="row"><a class="btn buy" href="#merch">Merch Soon</a><a class="btn ghost" href="#music">Hear the Music</a></div>
+<img class="car" src="car-pink.jpg" alt="Neon pink supercar">
+</header>
+<div class="marq">Store opens soon &bull; GTA6FLIXX merch &bull; music streaming now</div>
+<main class="wrap">
+<section id="merch"><h2 class="t">The Merch</h2><p class="sub">Store opens soon.</p>
+<div class="note" id="store-soon">Store opens soon. Buy buttons go live the moment checkout is connected.</div>
+<div class="note" style="font-size:20px;margin-top:14px">Wild GTA6FLIXX tees, hoodies, hats and more are coming. Real product photos drop with the store.</div></section>
+<section id="music"><h2 class="t">The Music</h2><p class="sub">Streaming now.</p>
+<div class="albums">
+<article class="alb"><img src="get-out-my-way.jpg" alt="Get Out My Way"><div><h3>Get Out My Way</h3><div class="r"><a class="btn buy" href="https://open.spotify.com/album/7vnOo1Jly6XMr6n7kWUlUV">Spotify</a><a class="btn ghost" href="https://music.apple.com/us/album/get-out-my-way/6833852286">Apple Music</a></div></div></article>
+<article class="alb"><img src="cracker-jack.jpg" alt="Cracker Jack"><div><h3>Cracker Jack</h3><div class="r"><a class="btn buy" href="https://open.spotify.com/album/6S7LJHAX2s4EIbdrIkl4pB">Spotify</a><a class="btn ghost" href="https://music.apple.com/us/album/cracker-jack/6834378949">Apple Music</a></div></div></article>
+<article class="alb"><img src="welcome-to-the-flixx-tapes.jpg" alt="Welcome to the Flixx Tapes"><div><h3>Welcome to the Flixx Tapes</h3><div class="r"><a class="btn buy" href="https://open.spotify.com/album/5xp4g7mK1mXb3YhRj4cNoi">Spotify</a><a class="btn ghost" href="https://music.apple.com/us/album/welcome-to-the-flixx-tapes/6834389944">Apple Music</a></div></div></article>
+</div></section></main>
+<footer>&copy; 2026 GTA6FLIXX. Unofficial fan-made merch. Not affiliated with or endorsed by Rockstar Games or Take-Two. All character and car art is original.</footer>
+<div class="sticky"><a class="btn buy" href="#merch">Merch Soon</a></div>
+</body></html>
